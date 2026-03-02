@@ -1,6 +1,6 @@
 # Deep learning with learnable product-structured activations
 
-[Saanjali Maharaj], 
+[Saanjali Maharaj](), 
 [Prasanth B. Nair](http://arrow.utias.utoronto.ca/~pbn)<br>
 University of Toronto Institute for Aerospace Studies
 
